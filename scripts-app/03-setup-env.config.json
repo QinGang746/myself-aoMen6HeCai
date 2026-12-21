@@ -1,7 +1,7 @@
 {
   "_说明_用途": "03-setup-env检查并安装环境.bat 的配置：检查/安装 Node 24、JDK 21、Android SDK，并配置 JAVA_HOME / ANDROID_HOME / PATH；可选安装 iTunes 与 Sideloadly。",
   "_说明_appDir": "【必填】Capacitor App 工程目录（有 package.json 的那个）。可写相对路径（相对本文件所在目录）。",
-  "appDir": "E:\\qgTest_ClaudeCode\\mysql-aoMen6HeCai-product-app",
+  "appDir": "E:\\qgTest_ClaudeCode\\myself-aoMen6HeCai-product-app",
 
   "_说明_target": "版本要求。Node 24 是 Capacitor 9 CLI 的最低要求；JDK 21 是 Capacitor 9 / Gradle 9.8 的要求；compileSdk 来自 App 工程 android/variables.gradle。",
   "target": {

@@ -1,13 +1,13 @@
 # iOS 云构建说明（无 Mac + 免费 Apple ID）
 
-> 目标：把 `mysql-aoMen6HeCai-product-app` 装到 iPhone 13 上，不通过浏览器。
+> 目标：把 `myself-aoMen6HeCai-product-app` 装到 iPhone 13 上，不通过浏览器。
 > 现实限制：iPhone 只能装 **IPA**，而 IPA 必须用 macOS + Xcode 生成；本机是 Windows。
 > 方案：用 **GitHub Actions 的 macOS runner** 生成**未签名 IPA**，再在 Windows 上用
 > **Sideloadly** 以你的免费 Apple ID 签名并安装。免费账号签的 App **7 天过期**，到期重装。
 >
 > **已验证（2026-12-09）**：仓库 `QinGang746/mysql-app-aoMen` 的 Run #4 构建成功，
 > 产物为 arm64、`MinimumOSVersion 16.0`、已放行 HTTP（ATS），
-> 本地副本：`mysql-aoMen6HeCai\2.4-App-安装包\ios\App-unsigned-*.ipa`。
+> 本地副本：`myself-aoMen6HeCai\2.4-App-安装包\ios\App-unsigned-*.ipa`。
 
 ---
 
@@ -32,7 +32,7 @@ Sideloadly（免费 Apple ID 签名）
 iPhone 13 安装 → 信任证书 → 7 天后重签
 ```
 
-工作流文件：`mysql-aoMen6HeCai-product-app\.github\workflows\build-ios-unsigned.yml`
+工作流文件：`myself-aoMen6HeCai-product-app\.github\workflows\build-ios-unsigned.yml`
 
 ---
 
@@ -51,7 +51,7 @@ iPhone 13 安装 → 信任证书 → 7 天后重签
 ### 2.1 把 App 工程推到 GitHub
 
 ```powershell
-cd E:\qgTest_ClaudeCode\mysql-aoMen6HeCai-product-app
+cd E:\qgTest_ClaudeCode\myself-aoMen6HeCai-product-app
 git init
 git add .
 git commit -m "init Capacitor app project"
@@ -83,7 +83,7 @@ git push -u origin main
 ## 4. Windows 上用 Sideloadly 安装（详细步骤）
 
 > 前提：本机已有 `App-unsigned-*.ipa`（仓库已构建，并已下载到
-> `mysql-aoMen6HeCai\2.4-App-安装包\ios\`）。这是**未签名**包，必须用 Sideloadly 签名后才能安装。
+> `myself-aoMen6HeCai\2.4-App-安装包\ios\`）。这是**未签名**包，必须用 Sideloadly 签名后才能安装。
 
 ### 4.1 一次性准备（Windows + iPhone）
 
@@ -115,7 +115,7 @@ git push -u origin main
 
 1. 打开 Sideloadly；
 2. IPA 一栏选择：
-   `E:\qgTest_ClaudeCode\mysql-aoMen6HeCai\2.4-App-安装包\ios\App-unsigned-20261209-170350.ipa`
+   `E:\qgTest_ClaudeCode\myself-aoMen6HeCai\2.4-App-安装包\ios\App-unsigned-20261209-170350.ipa`
    （也可以把 IPA 直接拖进窗口）；
 3. 顶部确认设备是你的 iPhone 13；
 4. **Apple ID** 填免费账号；

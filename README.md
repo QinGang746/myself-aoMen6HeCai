@@ -1,11 +1,11 @@
-# mysql-aoMen6HeCai
+# myself-aoMen6HeCai
 
 按功能拆分的独立模块，每个功能自成一个脚本目录（以 `scripts/` 下的前缀区分），输出统一放 `data-history/`。
 
 ## 目录
 
 ```
-mysql-aoMen6HeCai/
+myself-aoMen6HeCai/
 ├── scripts/
 │   ├── 03-fetch拉今年开奖数据.bat   双击运行：只拉今年（日常更新，快）
 │   ├── 03-fetch拉全部开奖数据.bat      双击运行：2020 年到今年（首次/全量，慢）
